@@ -3,23 +3,24 @@
   "pushed": [
    "DRW3.DE",
    "DTE.DE",
-   "FNTN.DE"
+   "FNTN.DE",
+   "VNA.DE"
   ],
-  "count": 3
+  "count": 4
  },
  "offen": [
   {
-   "ticker": "FNTN.DE",
-   "kurs": 25.059999465942383,
+   "ticker": "VNA.DE",
+   "kurs": 17.665000915527344,
    "score": 65,
-   "relvol": 0.3873457377441989,
-   "ziel": 25.100225104733852,
-   "stop": 25.03988664654665,
-   "ziel_pct": 0.1605173170340239,
-   "stop_pct": -0.08025865851701194,
-   "zeit_utc": "2026-11-30 10:59:13+00:00",
-   "zeit_de": "2026-11-30 11:59:13",
-   "ende_utc": "2026-11-30 11:14:13+00:00"
+   "relvol": 0.3595448449770705,
+   "ziel": 17.734499109492795,
+   "stop": 17.630251818544618,
+   "ziel_pct": 0.39342309857660174,
+   "stop_pct": -0.19671154928830087,
+   "zeit_utc": "2026-11-30 11:55:07+00:00",
+   "zeit_de": "2026-11-30 12:55:07",
+   "ende_utc": "2026-11-30 12:10:07+00:00"
   }
  ],
  "ergebnisse": [
@@ -666,6 +667,21 @@
    "netto": -0.846,
    "hoch": 0.055,
    "tief": -0.183,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-11-30 11:59:13",
+   "ticker": "FNTN.DE",
+   "score": 65,
+   "typ": "NORMAL",
+   "relvol": 0.3873457377441989,
+   "ziel_pct": 0.161,
+   "stop_pct": -0.08,
+   "ergebnis": "NICHTS",
+   "pct": -0.08,
+   "netto": -0.78,
+   "hoch": 0.08,
+   "tief": -0.08,
    "unvollstaendig": false
   }
  ]
