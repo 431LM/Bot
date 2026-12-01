@@ -5,21 +5,7 @@
   ],
   "count": 1
  },
- "offen": [
-  {
-   "ticker": "DTE.DE",
-   "kurs": 27.239999771118164,
-   "score": 65,
-   "relvol": 0.3929286777537998,
-   "ziel": 27.33961616985008,
-   "stop": 27.19019157175221,
-   "ziel_pct": 0.36569897051736777,
-   "stop_pct": -0.18284948525868389,
-   "zeit_utc": "2026-12-01 09:22:39+00:00",
-   "zeit_de": "2026-12-01 10:22:39",
-   "ende_utc": "2026-12-01 09:37:39+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -694,6 +680,21 @@
    "netto": -0.7,
    "hoch": 0.113,
    "tief": -0.142,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-01 10:22:39",
+   "ticker": "DTE.DE",
+   "score": 65,
+   "typ": "NORMAL",
+   "relvol": 0.3929286777537998,
+   "ziel_pct": 0.366,
+   "stop_pct": -0.183,
+   "ergebnis": "NICHTS",
+   "pct": 0.037,
+   "netto": -0.663,
+   "hoch": 0.073,
+   "tief": -0.11,
    "unvollstaendig": false
   }
  ]
