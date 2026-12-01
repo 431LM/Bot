@@ -3,9 +3,10 @@
   "pushed": [
    "DTE.DE",
    "FNTN.DE",
-   "BE"
+   "BE",
+   "TSLA"
   ],
-  "count": 3,
+  "count": 4,
   "exp_count": 1,
   "exp_pushed": [
    "SRT3.DE"
@@ -13,31 +14,17 @@
  },
  "offen": [
   {
-   "typ": "EXPLOSION",
-   "ticker": "SRT3.DE",
-   "kurs": 298.5,
-   "score": 85,
-   "relvol": 4.719135802469136,
-   "ziel": 299.96172541629704,
-   "stop": 297.7691372918515,
-   "ziel_pct": 0.48969025671592215,
-   "stop_pct": -0.24484512835796107,
-   "zeit_utc": "2026-12-01 15:50:49+00:00",
-   "zeit_de": "2026-12-01 16:50:49",
-   "ende_utc": "2026-12-01 16:05:49+00:00"
-  },
-  {
-   "ticker": "BE",
-   "kurs": 223.49000549316406,
-   "score": 95,
-   "relvol": 5.834532013727863,
-   "ziel": 228.82848751040635,
-   "stop": 220.82076448454293,
-   "ziel_pct": 2.3886893758233656,
-   "stop_pct": -1.1943446879116828,
-   "zeit_utc": "2026-12-01 15:50:49+00:00",
-   "zeit_de": "2026-12-01 16:50:49",
-   "ende_utc": "2026-12-01 16:05:49+00:00"
+   "ticker": "TSLA",
+   "kurs": 423.75,
+   "score": 79,
+   "relvol": 1.1318938424016836,
+   "ziel": 428.30518379150834,
+   "stop": 421.4724081042458,
+   "ziel_pct": 1.0749696263146695,
+   "stop_pct": -0.5374848131573348,
+   "zeit_utc": "2026-12-01 17:40:41+00:00",
+   "zeit_de": "2026-12-01 18:40:41",
+   "ende_utc": "2026-12-01 17:55:41+00:00"
   }
  ],
  "ergebnisse": [
@@ -744,6 +731,36 @@
    "netto": -0.859,
    "hoch": -0.159,
    "tief": -0.518,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-01 16:50:49",
+   "ticker": "SRT3.DE",
+   "score": 85,
+   "typ": "EXPLOSION",
+   "relvol": 4.719135802469136,
+   "ziel_pct": 0.49,
+   "stop_pct": -0.245,
+   "ergebnis": "ZIEL",
+   "pct": 0.49,
+   "netto": -0.21,
+   "hoch": 0.57,
+   "tief": 0.302,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-01 16:50:49",
+   "ticker": "BE",
+   "score": 95,
+   "typ": "NORMAL",
+   "relvol": 5.834532013727863,
+   "ziel_pct": 2.389,
+   "stop_pct": -1.194,
+   "ergebnis": "NICHTS",
+   "pct": -0.463,
+   "netto": -1.163,
+   "hoch": 0.452,
+   "tief": -0.792,
    "unvollstaendig": false
   }
  ]
