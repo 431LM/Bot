@@ -12,35 +12,7 @@
    "MRVL"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "MRVL",
-   "kurs": 151.05999755859375,
-   "score": 90,
-   "relvol": 22.358454969715023,
-   "ziel": 154.2134018465095,
-   "stop": 149.48329541463588,
-   "ziel_pct": 2.087517767033334,
-   "stop_pct": -1.043758883516667,
-   "zeit_utc": "2026-12-02 15:54:28+00:00",
-   "zeit_de": "2026-12-02 16:54:28",
-   "ende_utc": "2026-12-02 16:09:28+00:00"
-  },
-  {
-   "ticker": "PINS",
-   "kurs": 21.81999969482422,
-   "score": 95,
-   "relvol": 2.6920547448907435,
-   "ziel": 22.082801333258114,
-   "stop": 21.68859887560727,
-   "ziel_pct": 1.2044071590717602,
-   "stop_pct": -0.6022035795358801,
-   "zeit_utc": "2026-12-02 15:54:28+00:00",
-   "zeit_de": "2026-12-02 16:54:28",
-   "ende_utc": "2026-12-02 16:09:28+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -835,6 +807,36 @@
    "netto": -0.761,
    "hoch": -0.02,
    "tief": -0.101,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-02 16:54:28",
+   "ticker": "MRVL",
+   "score": 90,
+   "typ": "EXPLOSION",
+   "relvol": 22.358454969715023,
+   "ziel_pct": 2.088,
+   "stop_pct": -1.044,
+   "ergebnis": "NICHTS",
+   "pct": -0.205,
+   "netto": -0.905,
+   "hoch": 0.397,
+   "tief": -0.569,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-02 16:54:28",
+   "ticker": "PINS",
+   "score": 95,
+   "typ": "NORMAL",
+   "relvol": 2.6920547448907435,
+   "ziel_pct": 1.204,
+   "stop_pct": -0.602,
+   "ergebnis": "NICHTS",
+   "pct": -0.481,
+   "netto": -1.181,
+   "hoch": 0.16,
+   "tief": -0.589,
    "unvollstaendig": false
   }
  ]
