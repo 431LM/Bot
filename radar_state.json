@@ -7,38 +7,26 @@
    "CRWD"
   ],
   "count": 4,
-  "exp_count": 1,
+  "exp_count": 2,
   "exp_pushed": [
-   "FFIV"
+   "FFIV",
+   "PLAB"
   ]
  },
  "offen": [
   {
    "typ": "EXPLOSION",
-   "ticker": "FFIV",
-   "kurs": 390.489990234375,
-   "score": 90,
-   "relvol": 5.009165377785416,
-   "ziel": 394.04789799478357,
-   "stop": 388.71103635417074,
-   "ziel_pct": 0.9111392991848707,
-   "stop_pct": -0.45556964959243534,
-   "zeit_utc": "2026-12-03 16:17:40+00:00",
-   "zeit_de": "2026-12-03 17:17:40",
-   "ende_utc": "2026-12-03 16:32:40+00:00"
-  },
-  {
-   "ticker": "CRWD",
-   "kurs": 271.8299865722656,
-   "score": 95,
-   "relvol": 3.1476680681285654,
-   "ziel": 275.7301437414606,
-   "stop": 269.8799079876681,
-   "ziel_pct": 1.4347781193588496,
-   "stop_pct": -0.7173890596794248,
-   "zeit_utc": "2026-12-03 16:17:40+00:00",
-   "zeit_de": "2026-12-03 17:17:40",
-   "ende_utc": "2026-12-03 16:32:40+00:00"
+   "ticker": "PLAB",
+   "kurs": 27.81999969482422,
+   "score": 94,
+   "relvol": 5.435453344284541,
+   "ziel": 28.138514803740946,
+   "stop": 27.660742140365855,
+   "ziel_pct": 1.1449141351931404,
+   "stop_pct": -0.5724570675965702,
+   "zeit_utc": "2026-12-03 18:24:48+00:00",
+   "zeit_de": "2026-12-03 19:24:48",
+   "ende_utc": "2026-12-03 18:39:48+00:00"
   }
  ],
  "ergebnisse": [
@@ -910,6 +898,36 @@
    "netto": -0.862,
    "hoch": -0.061,
    "tief": -0.222,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-03 17:17:40",
+   "ticker": "FFIV",
+   "score": 90,
+   "typ": "EXPLOSION",
+   "relvol": 5.009165377785416,
+   "ziel_pct": 0.911,
+   "stop_pct": -0.456,
+   "ergebnis": "STOPP",
+   "pct": -0.456,
+   "netto": -1.156,
+   "hoch": 0.498,
+   "tief": -0.638,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-03 17:17:40",
+   "ticker": "CRWD",
+   "score": 95,
+   "typ": "NORMAL",
+   "relvol": 3.1476680681285654,
+   "ziel_pct": 1.435,
+   "stop_pct": -0.717,
+   "ergebnis": "NICHTS",
+   "pct": -0.342,
+   "netto": -1.042,
+   "hoch": 0.072,
+   "tief": -0.464,
    "unvollstaendig": false
   }
  ]
