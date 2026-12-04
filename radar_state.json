@@ -12,22 +12,7 @@
    "IBM"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "IBM",
-   "kurs": 277.9849853515625,
-   "score": 87,
-   "relvol": 4.853447666944495,
-   "ziel": 280.1756601654296,
-   "stop": 276.88964794462896,
-   "ziel_pct": 0.7880550854559906,
-   "stop_pct": -0.3940275427279953,
-   "zeit_utc": "2026-12-04 16:28:39+00:00",
-   "zeit_de": "2026-12-04 17:28:39",
-   "ende_utc": "2026-12-04 16:43:39+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1002,6 +987,21 @@
    "netto": -0.543,
    "hoch": 0.157,
    "tief": 0.157,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-04 17:28:39",
+   "ticker": "IBM",
+   "score": 87,
+   "typ": "EXPLOSION",
+   "relvol": 4.853447666944495,
+   "ziel_pct": 0.788,
+   "stop_pct": -0.394,
+   "ergebnis": "ZIEL",
+   "pct": 0.788,
+   "netto": 0.088,
+   "hoch": 0.797,
+   "tief": -0.092,
    "unvollstaendig": false
   }
  ]
