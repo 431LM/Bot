@@ -8,21 +8,7 @@
   ],
   "count": 4
  },
- "offen": [
-  {
-   "ticker": "FNTN.DE",
-   "kurs": 25.420000076293945,
-   "score": 65,
-   "relvol": 0.19736200746271476,
-   "ziel": 25.479814946602797,
-   "stop": 25.390092641139518,
-   "ziel_pct": 0.23530633410436155,
-   "stop_pct": -0.11765316705218078,
-   "zeit_utc": "2026-12-04 11:39:14+00:00",
-   "zeit_de": "2026-12-04 12:39:14",
-   "ende_utc": "2026-12-04 11:54:14+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -982,6 +968,21 @@
    "netto": -0.591,
    "hoch": 0.182,
    "tief": -0.073,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-04 12:39:14",
+   "ticker": "FNTN.DE",
+   "score": 65,
+   "typ": "NORMAL",
+   "relvol": 0.19736200746271476,
+   "ziel_pct": 0.235,
+   "stop_pct": -0.118,
+   "ergebnis": "NICHTS",
+   "pct": 0.157,
+   "netto": -0.543,
+   "hoch": 0.157,
+   "tief": 0.157,
    "unvollstaendig": false
   }
  ]
