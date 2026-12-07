@@ -13,22 +13,7 @@
    "CMCSA"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "CMCSA",
-   "kurs": 25.34000015258789,
-   "score": 87,
-   "relvol": 3.884337065871786,
-   "ziel": 25.538042384874412,
-   "stop": 25.240979036444628,
-   "ziel_pct": 0.7815399806392622,
-   "stop_pct": -0.3907699903196311,
-   "zeit_utc": "2026-12-07 18:38:11+00:00",
-   "zeit_de": "2026-12-07 19:38:11",
-   "ende_utc": "2026-12-07 18:53:11+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1093,6 +1078,21 @@
    "netto": -0.924,
    "hoch": 0.506,
    "tief": -0.275,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-07 19:38:11",
+   "ticker": "CMCSA",
+   "score": 87,
+   "typ": "EXPLOSION",
+   "relvol": 3.884337065871786,
+   "ziel_pct": 0.782,
+   "stop_pct": -0.391,
+   "ergebnis": "NICHTS",
+   "pct": 0.257,
+   "netto": -0.443,
+   "hoch": 0.592,
+   "tief": -0.158,
    "unvollstaendig": false
   }
  ]
