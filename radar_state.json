@@ -7,12 +7,28 @@
    "VNA.DE"
   ],
   "count": 4,
-  "exp_count": 1,
+  "exp_count": 2,
   "exp_pushed": [
-   "TSLA"
+   "TSLA",
+   "CMCSA"
   ]
  },
- "offen": [],
+ "offen": [
+  {
+   "typ": "EXPLOSION",
+   "ticker": "CMCSA",
+   "kurs": 25.34000015258789,
+   "score": 87,
+   "relvol": 3.884337065871786,
+   "ziel": 25.538042384874412,
+   "stop": 25.240979036444628,
+   "ziel_pct": 0.7815399806392622,
+   "stop_pct": -0.3907699903196311,
+   "zeit_utc": "2026-12-07 18:38:11+00:00",
+   "zeit_de": "2026-12-07 19:38:11",
+   "ende_utc": "2026-12-07 18:53:11+00:00"
+  }
+ ],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
