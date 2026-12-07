@@ -259,3 +259,23 @@ date,ticker,score,max,price,reasons
 2026-12-04,SMCI,1,8,24.53,"Short-Anteil 14.1 % vom Float; Days to Cover 1.8; Float 560 Mio. Aktien; Volumen 0.6x; kein Ausbruch; Quartalszahlen in 60 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
 2026-12-04,ARM,1,8,161.39,"Short-Anteil 11.5 % vom Float; Days to Cover 2.9; Float 145 Mio. Aktien; Volumen 1.3x; kein Ausbruch; Quartalszahlen in 61 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
 2026-12-04,UBER,0,8,64.56,"Short-Anteil 2.4 % vom Float; Days to Cover 2.6; Float 2036 Mio. Aktien; Volumen 0.9x; kein Ausbruch; Quartalszahlen in 61 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
+2026-12-07,SNG.DE,1,3,30.2,Float 8 Mio. Aktien; Volumen 0.9x; kein Ausbruch
+2026-12-07,NVDA,0,8,130.87,"Short-Anteil 1.3 % vom Float; Days to Cover 1.6; Float 23188 Mio. Aktien; Volumen 0.9x; kein Ausbruch; Quartalszahlen in 79 Tagen; Analysten 30 Tage: 0 hoch, 9 runter"
+2026-12-07,AMD,1,8,428.69,"Short-Anteil 3.0 % vom Float; Days to Cover 1.5; Float 1631 Mio. Aktien; Volumen 0.5x; kein Ausbruch; Quartalszahlen in 57 Tagen; Analysten 30 Tage: 2 hoch, 0 runter"
+2026-12-07,TSLA,1,8,368.12,"Short-Anteil 2.0 % vom Float; Days to Cover 1.6; Float 2822 Mio. Aktien; Volumen 2.3x; kein Ausbruch; Quartalszahlen in 51 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
+2026-12-07,PLTR,0,8,177.56,"Short-Anteil 2.5 % vom Float; Days to Cover 2.2; Float 2115 Mio. Aktien; Volumen 0.7x; kein Ausbruch; Quartalszahlen in 56 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
+2026-12-07,AAPL,1,8,349.46,"Short-Anteil 1.0 % vom Float; Days to Cover 3.0; Float 14507 Mio. Aktien; Volumen 0.7x; kein Ausbruch; Quartalszahlen in 52 Tagen; Analysten 30 Tage: 1 hoch, 0 runter"
+2026-12-07,MSFT,0,8,458.57,"Short-Anteil 0.9 % vom Float; Days to Cover 2.6; Float 7415 Mio. Aktien; Volumen 0.8x; kein Ausbruch; Quartalszahlen in 51 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
+2026-12-07,META,0,8,650.6,"Short-Anteil 2.7 % vom Float; Days to Cover 2.6; Float 2211 Mio. Aktien; Volumen 1.1x; kein Ausbruch; Quartalszahlen in 51 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
+2026-12-07,AMZN,0,8,255.26,"Short-Anteil 1.0 % vom Float; Days to Cover 2.1; Float 9838 Mio. Aktien; Volumen 0.6x; kein Ausbruch; Quartalszahlen in 59 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
+2026-12-07,SAP.DE,0,4,189.22,Float 1088 Mio. Aktien; Volumen 0.6x; kein Ausbruch; Quartalszahlen in 52 Tagen
+2026-12-07,SIE.DE,0,4,265.05,Float 769 Mio. Aktien; Volumen 0.7x; kein Ausbruch; Quartalszahlen in 66 Tagen
+2026-12-07,RHM.DE,1,4,778.1,Float 47 Mio. Aktien; Volumen 0.6x; kein Ausbruch; Quartalszahlen in 93 Tagen
+2026-12-07,ALV.DE,0,4,471.6,Float 374 Mio. Aktien; Volumen 0.6x; kein Ausbruch; Quartalszahlen in 79 Tagen
+2026-12-07,AIR.DE,0,4,198.32,Float 671 Mio. Aktien; Volumen 0.6x; kein Ausbruch; Quartalszahlen in 73 Tagen
+2026-12-07,IFX.DE,0,4,45.395,Float 1301 Mio. Aktien; Volumen 0.6x; kein Ausbruch; Quartalszahlen in 58 Tagen
+2026-12-07,COIN,1,8,98.55,"Short-Anteil 11.1 % vom Float; Days to Cover 3.0; Float 221 Mio. Aktien; Volumen 1.6x; kein Ausbruch; Quartalszahlen in 66 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
+2026-12-07,MSTR,0,8,65.07,"Short-Anteil 6.8 % vom Float; Days to Cover 1.5; Float 402 Mio. Aktien; Volumen 1.5x; kein Ausbruch; Quartalszahlen in 59 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
+2026-12-07,SMCI,1,8,23.08,"Short-Anteil 14.1 % vom Float; Days to Cover 1.8; Float 560 Mio. Aktien; Volumen 0.7x; kein Ausbruch; Quartalszahlen in 57 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
+2026-12-07,ARM,1,8,153.85,"Short-Anteil 11.5 % vom Float; Days to Cover 2.9; Float 145 Mio. Aktien; Volumen 0.8x; kein Ausbruch; Quartalszahlen in 58 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
+2026-12-07,UBER,0,8,63.86,"Short-Anteil 2.4 % vom Float; Days to Cover 2.6; Float 2036 Mio. Aktien; Volumen 1.2x; kein Ausbruch; Quartalszahlen in 58 Tagen; Analysten 30 Tage: 0 hoch, 0 runter"
