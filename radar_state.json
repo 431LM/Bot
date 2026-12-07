@@ -12,22 +12,7 @@
    "TSLA"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "TSLA",
-   "kurs": 367.510009765625,
-   "score": 96,
-   "relvol": 33.83413289186424,
-   "ziel": 370.65633070921353,
-   "stop": 365.93684929383073,
-   "ziel_pct": 0.8561184348679572,
-   "stop_pct": -0.4280592174339786,
-   "zeit_utc": "2026-12-07 15:36:17+00:00",
-   "zeit_de": "2026-12-07 16:36:17",
-   "ende_utc": "2026-12-07 15:51:17+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1077,6 +1062,21 @@
    "netto": -0.934,
    "hoch": 0.0,
    "tief": -0.467,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-07 16:36:17",
+   "ticker": "TSLA",
+   "score": 96,
+   "typ": "EXPLOSION",
+   "relvol": 33.83413289186424,
+   "ziel_pct": 0.856,
+   "stop_pct": -0.428,
+   "ergebnis": "NICHTS",
+   "pct": -0.224,
+   "netto": -0.924,
+   "hoch": 0.506,
+   "tief": -0.275,
    "unvollstaendig": false
   }
  ]
