@@ -8,21 +8,7 @@
   ],
   "count": 4
  },
- "offen": [
-  {
-   "ticker": "VNA.DE",
-   "kurs": 18.219999313354492,
-   "score": 65,
-   "relvol": 0.3749497764934393,
-   "ziel": 18.305276630935975,
-   "stop": 18.177360654563753,
-   "ziel_pct": 0.46804237538568605,
-   "stop_pct": -0.23402118769284302,
-   "zeit_utc": "2026-12-07 11:52:22+00:00",
-   "zeit_de": "2026-12-07 12:52:22",
-   "ende_utc": "2026-12-07 12:07:22+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1057,6 +1043,21 @@
    "netto": -0.579,
    "hoch": 0.161,
    "tief": 0.121,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-07 12:52:22",
+   "ticker": "VNA.DE",
+   "score": 65,
+   "typ": "NORMAL",
+   "relvol": 0.3749497764934393,
+   "ziel_pct": 0.468,
+   "stop_pct": -0.234,
+   "ergebnis": "STOPP",
+   "pct": -0.234,
+   "netto": -0.934,
+   "hoch": 0.0,
+   "tief": -0.467,
    "unvollstaendig": false
   }
  ]
