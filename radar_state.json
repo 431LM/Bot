@@ -13,22 +13,7 @@
    "RBLX"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "RBLX",
-   "kurs": 67.73999786376953,
-   "score": 76,
-   "relvol": 3.8602469649500684,
-   "ziel": 68.78560226682758,
-   "stop": 67.2171956622405,
-   "ziel_pct": 1.543555411916095,
-   "stop_pct": -0.7717777059580475,
-   "zeit_utc": "2026-12-08 16:56:05+00:00",
-   "zeit_de": "2026-12-08 17:56:05",
-   "ende_utc": "2026-12-08 17:11:05+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1183,6 +1168,21 @@
    "netto": -0.12,
    "hoch": 1.696,
    "tief": -0.25,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-08 17:56:05",
+   "ticker": "RBLX",
+   "score": 76,
+   "typ": "EXPLOSION",
+   "relvol": 3.8602469649500684,
+   "ziel_pct": 1.544,
+   "stop_pct": -0.772,
+   "ergebnis": "NICHTS",
+   "pct": 0.34,
+   "netto": -0.36,
+   "hoch": 0.518,
+   "tief": -0.207,
    "unvollstaendig": false
   }
  ]
