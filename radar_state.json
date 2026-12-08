@@ -12,22 +12,7 @@
    "SCHW"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "SCHW",
-   "kurs": 91.98999786376953,
-   "score": 99,
-   "relvol": 6.353303476135185,
-   "ziel": 92.52382667793628,
-   "stop": 91.72308345668615,
-   "ziel_pct": 0.5803118018953778,
-   "stop_pct": -0.2901559009476889,
-   "zeit_utc": "2026-12-08 14:56:49+00:00",
-   "zeit_de": "2026-12-08 15:56:49",
-   "ende_utc": "2026-12-08 15:11:49+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1167,6 +1152,21 @@
    "netto": -0.778,
    "hoch": 0.078,
    "tief": -0.156,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-08 15:56:49",
+   "ticker": "SCHW",
+   "score": 99,
+   "typ": "EXPLOSION",
+   "relvol": 6.353303476135185,
+   "ziel_pct": 0.58,
+   "stop_pct": -0.29,
+   "ergebnis": "ZIEL",
+   "pct": 0.58,
+   "netto": -0.12,
+   "hoch": 1.696,
+   "tief": -0.25,
    "unvollstaendig": false
   }
  ]
