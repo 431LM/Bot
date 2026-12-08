@@ -7,12 +7,28 @@
    "FNTN.DE"
   ],
   "count": 4,
-  "exp_count": 1,
+  "exp_count": 2,
   "exp_pushed": [
-   "SCHW"
+   "SCHW",
+   "RBLX"
   ]
  },
- "offen": [],
+ "offen": [
+  {
+   "typ": "EXPLOSION",
+   "ticker": "RBLX",
+   "kurs": 67.73999786376953,
+   "score": 76,
+   "relvol": 3.8602469649500684,
+   "ziel": 68.78560226682758,
+   "stop": 67.2171956622405,
+   "ziel_pct": 1.543555411916095,
+   "stop_pct": -0.7717777059580475,
+   "zeit_utc": "2026-12-08 16:56:05+00:00",
+   "zeit_de": "2026-12-08 17:56:05",
+   "ende_utc": "2026-12-08 17:11:05+00:00"
+  }
+ ],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
