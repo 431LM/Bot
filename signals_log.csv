@@ -3,3 +3,4 @@ time,ticker,type,bar,price,vol_x,rsi,detail
 2026-12-03 19:52,MSTR,SCHWAECHE,2026-12-03,69.5,2.9,27.0,Bruch des 20-Tage-Tiefs + Volumen
 2026-12-04 16:46,SNG.DE,LONG,2026-12-04,28.2,2.0,71.0,Ausbruch + Volumen + über SMA50
 2026-12-04 22:02,MSTR,SCHWAECHE,2026-12-04,64.4,2.3,25.0,Bruch des 20-Tage-Tiefs + Volumen
+2026-12-09 17:21,SNG.DE,LONG,2026-12-09,44.5,2.4,84.0,Ausbruch + Volumen + über SMA50
