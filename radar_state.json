@@ -7,12 +7,28 @@
    "FNTN.DE"
   ],
   "count": 4,
-  "exp_count": 1,
+  "exp_count": 2,
   "exp_pushed": [
-   "PLAB"
+   "PLAB",
+   "VKTX"
   ]
  },
- "offen": [],
+ "offen": [
+  {
+   "typ": "EXPLOSION",
+   "ticker": "VKTX",
+   "kurs": 32.779998779296875,
+   "score": 88,
+   "relvol": 5.345676485082831,
+   "ziel": 33.268169371923996,
+   "stop": 32.53591348298331,
+   "ziel_pct": 1.489233101910425,
+   "stop_pct": -0.7446165509552125,
+   "zeit_utc": "2026-12-09 18:26:23+00:00",
+   "zeit_de": "2026-12-09 19:26:23",
+   "ende_utc": "2026-12-09 18:41:23+00:00"
+  }
+ ],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
