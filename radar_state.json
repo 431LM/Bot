@@ -12,22 +12,7 @@
    "PLAB"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "PLAB",
-   "kurs": 20.969999313354492,
-   "score": 99,
-   "relvol": 10.773821103827448,
-   "ziel": 21.216901350339906,
-   "stop": 20.846548294861787,
-   "ziel_pct": 1.1774060327611837,
-   "stop_pct": -0.5887030163805919,
-   "zeit_utc": "2026-12-09 15:27:58+00:00",
-   "zeit_de": "2026-12-09 16:27:58",
-   "ende_utc": "2026-12-09 15:42:58+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1257,6 +1242,21 @@
    "netto": -0.853,
    "hoch": 0.077,
    "tief": -0.23,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-09 16:27:58",
+   "ticker": "PLAB",
+   "score": 99,
+   "typ": "EXPLOSION",
+   "relvol": 10.773821103827448,
+   "ziel_pct": 1.177,
+   "stop_pct": -0.589,
+   "ergebnis": "STOPP",
+   "pct": -0.589,
+   "netto": -1.289,
+   "hoch": 0.429,
+   "tief": -2.0,
    "unvollstaendig": false
   }
  ]
