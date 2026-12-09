@@ -6,21 +6,26 @@
    "SY1.DE",
    "FNTN.DE"
   ],
-  "count": 4
+  "count": 4,
+  "exp_count": 1,
+  "exp_pushed": [
+   "PLAB"
+  ]
  },
  "offen": [
   {
-   "ticker": "FNTN.DE",
-   "kurs": 26.040000915527344,
-   "score": 62,
-   "relvol": 0.5734117730351954,
-   "ziel": 26.119937541079086,
-   "stop": 26.00003260275147,
-   "ziel_pct": 0.30697627780833486,
-   "stop_pct": -0.15348813890416743,
-   "zeit_utc": "2026-12-09 13:52:35+00:00",
-   "zeit_de": "2026-12-09 14:52:35",
-   "ende_utc": "2026-12-09 14:07:35+00:00"
+   "typ": "EXPLOSION",
+   "ticker": "PLAB",
+   "kurs": 20.969999313354492,
+   "score": 99,
+   "relvol": 10.773821103827448,
+   "ziel": 21.216901350339906,
+   "stop": 20.846548294861787,
+   "ziel_pct": 1.1774060327611837,
+   "stop_pct": -0.5887030163805919,
+   "zeit_utc": "2026-12-09 15:27:58+00:00",
+   "zeit_de": "2026-12-09 16:27:58",
+   "ende_utc": "2026-12-09 15:42:58+00:00"
   }
  ],
  "ergebnisse": [
@@ -1237,6 +1242,21 @@
    "netto": -0.821,
    "hoch": -0.04,
    "tief": -0.121,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-09 14:52:35",
+   "ticker": "FNTN.DE",
+   "score": 62,
+   "typ": "NORMAL",
+   "relvol": 0.5734117730351954,
+   "ziel_pct": 0.307,
+   "stop_pct": -0.153,
+   "ergebnis": "STOPP",
+   "pct": -0.153,
+   "netto": -0.853,
+   "hoch": 0.077,
+   "tief": -0.23,
    "unvollstaendig": false
   }
  ]
