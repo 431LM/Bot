@@ -7,26 +7,27 @@
    "FNTN.DE"
   ],
   "count": 4,
-  "exp_count": 2,
+  "exp_count": 3,
   "exp_pushed": [
    "PLAB",
-   "VKTX"
+   "VKTX",
+   "PL"
   ]
  },
  "offen": [
   {
    "typ": "EXPLOSION",
-   "ticker": "VKTX",
-   "kurs": 32.779998779296875,
-   "score": 88,
-   "relvol": 5.345676485082831,
-   "ziel": 33.268169371923996,
-   "stop": 32.53591348298331,
-   "ziel_pct": 1.489233101910425,
-   "stop_pct": -0.7446165509552125,
-   "zeit_utc": "2026-12-09 18:26:23+00:00",
-   "zeit_de": "2026-12-09 19:26:23",
-   "ende_utc": "2026-12-09 18:41:23+00:00"
+   "ticker": "PL",
+   "kurs": 11.635000228881836,
+   "score": 93,
+   "relvol": 8.072856454720617,
+   "ziel": 11.840491366728513,
+   "stop": 11.532254659958499,
+   "ziel_pct": 1.766146401412006,
+   "stop_pct": -0.883073200706003,
+   "zeit_utc": "2026-12-09 19:33:28+00:00",
+   "zeit_de": "2026-12-09 20:33:28",
+   "ende_utc": "2026-12-09 19:48:28+00:00"
   }
  ],
  "ergebnisse": [
@@ -1273,6 +1274,21 @@
    "netto": -1.289,
    "hoch": 0.429,
    "tief": -2.0,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-09 19:26:23",
+   "ticker": "VKTX",
+   "score": 88,
+   "typ": "EXPLOSION",
+   "relvol": 5.345676485082831,
+   "ziel_pct": 1.489,
+   "stop_pct": -0.745,
+   "ergebnis": "ZIEL",
+   "pct": 1.489,
+   "netto": 0.789,
+   "hoch": 3.232,
+   "tief": -0.092,
    "unvollstaendig": false
   }
  ]
