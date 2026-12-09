@@ -14,22 +14,7 @@
    "PL"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "PL",
-   "kurs": 11.635000228881836,
-   "score": 93,
-   "relvol": 8.072856454720617,
-   "ziel": 11.840491366728513,
-   "stop": 11.532254659958499,
-   "ziel_pct": 1.766146401412006,
-   "stop_pct": -0.883073200706003,
-   "zeit_utc": "2026-12-09 19:33:28+00:00",
-   "zeit_de": "2026-12-09 20:33:28",
-   "ende_utc": "2026-12-09 19:48:28+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1289,6 +1274,21 @@
    "netto": 0.789,
    "hoch": 3.232,
    "tief": -0.092,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-09 20:33:28",
+   "ticker": "PL",
+   "score": 93,
+   "typ": "EXPLOSION",
+   "relvol": 8.072856454720617,
+   "ziel_pct": 1.766,
+   "stop_pct": -0.883,
+   "ergebnis": "NICHTS",
+   "pct": -0.344,
+   "netto": -1.044,
+   "hoch": 0.816,
+   "tief": -0.859,
    "unvollstaendig": false
   }
  ]
