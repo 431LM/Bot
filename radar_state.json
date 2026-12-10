@@ -6,21 +6,26 @@
    "VNA.DE",
    "AVAV"
   ],
-  "count": 4
+  "count": 4,
+  "exp_count": 1,
+  "exp_pushed": [
+   "PINS"
+  ]
  },
  "offen": [
   {
-   "ticker": "AVAV",
-   "kurs": 139.625,
-   "score": 77,
-   "relvol": 2.835739053396244,
-   "ziel": 143.17556017514755,
-   "stop": 137.84971991242622,
-   "ziel_pct": 2.542925819264147,
-   "stop_pct": -1.2714629096320735,
-   "zeit_utc": "2026-12-10 16:05:30+00:00",
-   "zeit_de": "2026-12-10 17:05:30",
-   "ende_utc": "2026-12-10 16:20:30+00:00"
+   "typ": "EXPLOSION",
+   "ticker": "PINS",
+   "kurs": 20.764999389648438,
+   "score": 99,
+   "relvol": 7.700507677718478,
+   "ziel": 21.05960734580521,
+   "stop": 20.61769541157005,
+   "ziel_pct": 1.418771802630723,
+   "stop_pct": -0.7093859013153615,
+   "zeit_utc": "2026-12-10 17:43:06+00:00",
+   "zeit_de": "2026-12-10 18:43:06",
+   "ende_utc": "2026-12-10 17:58:06+00:00"
   }
  ],
  "ergebnisse": [
@@ -1342,6 +1347,21 @@
    "netto": -0.727,
    "hoch": -0.027,
    "tief": -0.191,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-10 17:05:30",
+   "ticker": "AVAV",
+   "score": 77,
+   "typ": "NORMAL",
+   "relvol": 2.835739053396244,
+   "ziel_pct": 2.543,
+   "stop_pct": -1.271,
+   "ergebnis": "NICHTS",
+   "pct": 0.541,
+   "netto": -0.159,
+   "hoch": 0.863,
+   "tief": -0.161,
    "unvollstaendig": false
   }
  ]
