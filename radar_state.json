@@ -12,22 +12,7 @@
    "PINS"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "PINS",
-   "kurs": 20.764999389648438,
-   "score": 99,
-   "relvol": 7.700507677718478,
-   "ziel": 21.05960734580521,
-   "stop": 20.61769541157005,
-   "ziel_pct": 1.418771802630723,
-   "stop_pct": -0.7093859013153615,
-   "zeit_utc": "2026-12-10 17:43:06+00:00",
-   "zeit_de": "2026-12-10 18:43:06",
-   "ende_utc": "2026-12-10 17:58:06+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1362,6 +1347,21 @@
    "netto": -0.159,
    "hoch": 0.863,
    "tief": -0.161,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-10 18:43:06",
+   "ticker": "PINS",
+   "score": 99,
+   "typ": "EXPLOSION",
+   "relvol": 7.700507677718478,
+   "ziel_pct": 1.419,
+   "stop_pct": -0.709,
+   "ergebnis": "NICHTS",
+   "pct": -0.096,
+   "netto": -0.796,
+   "hoch": 0.843,
+   "tief": -0.361,
    "unvollstaendig": false
   }
  ]
