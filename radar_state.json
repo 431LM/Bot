@@ -7,12 +7,28 @@
    "AVAV"
   ],
   "count": 4,
-  "exp_count": 1,
+  "exp_count": 2,
   "exp_pushed": [
-   "PINS"
+   "PINS",
+   "ADBE"
   ]
  },
- "offen": [],
+ "offen": [
+  {
+   "typ": "EXPLOSION",
+   "ticker": "ADBE",
+   "kurs": 202.55999755859375,
+   "score": 88,
+   "relvol": 4.970015296802523,
+   "ziel": 204.56284909695387,
+   "stop": 201.5585717894137,
+   "ziel_pct": 0.98876953125,
+   "stop_pct": -0.494384765625,
+   "zeit_utc": "2026-12-10 20:18:02+00:00",
+   "zeit_de": "2026-12-10 21:18:02",
+   "ende_utc": "2026-12-10 20:33:02+00:00"
+  }
+ ],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
