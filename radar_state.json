@@ -10,21 +10,7 @@
    "NDA.DE"
   ]
  },
- "offen": [
-  {
-   "ticker": "FNTN.DE",
-   "kurs": 26.540000915527344,
-   "score": 62,
-   "relvol": 0.7930417418018427,
-   "ziel": 26.620577799938822,
-   "stop": 26.499712473321605,
-   "ziel_pct": 0.3036054319212155,
-   "stop_pct": -0.15180271596060774,
-   "zeit_utc": "2026-12-11 12:02:39+00:00",
-   "zeit_de": "2026-12-11 13:02:39",
-   "ende_utc": "2026-12-11 12:17:39+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1419,6 +1405,21 @@
    "netto": -0.446,
    "hoch": 0.254,
    "tief": 0.0,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-11 13:02:39",
+   "ticker": "FNTN.DE",
+   "score": 62,
+   "typ": "NORMAL",
+   "relvol": 0.7930417418018427,
+   "ziel_pct": 0.304,
+   "stop_pct": -0.152,
+   "ergebnis": "NICHTS",
+   "pct": 0.151,
+   "netto": -0.549,
+   "hoch": 0.301,
+   "tief": 0.151,
    "unvollstaendig": false
   }
  ]
