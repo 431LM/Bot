@@ -14,22 +14,7 @@
    "GPN"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "GPN",
-   "kurs": 88.4000015258789,
-   "score": 73,
-   "relvol": 3.123251417769376,
-   "ziel": 89.13393253974354,
-   "stop": 88.03303601894659,
-   "ziel_pct": 0.8302386891359673,
-   "stop_pct": -0.41511934456798366,
-   "zeit_utc": "2026-12-11 18:18:09+00:00",
-   "zeit_de": "2026-12-11 19:18:09",
-   "ende_utc": "2026-12-11 18:33:09+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1484,6 +1469,21 @@
    "netto": -1.55,
    "hoch": 0.121,
    "tief": -0.933,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-11 19:18:09",
+   "ticker": "GPN",
+   "score": 73,
+   "typ": "EXPLOSION",
+   "relvol": 3.123251417769376,
+   "ziel_pct": 0.83,
+   "stop_pct": -0.415,
+   "ergebnis": "STOPP",
+   "pct": -0.415,
+   "netto": -1.115,
+   "hoch": 0.113,
+   "tief": -0.43,
    "unvollstaendig": false
   }
  ]
