@@ -3,21 +3,26 @@
   "pushed": [
    "LHA.DE"
   ],
-  "count": 1
+  "count": 1,
+  "exp_count": 1,
+  "exp_pushed": [
+   "NDA.DE"
+  ]
  },
  "offen": [
   {
-   "ticker": "LHA.DE",
-   "kurs": 8.947999954223633,
-   "score": 61,
-   "relvol": 1.035475162648789,
-   "ziel": 8.988606063677441,
-   "stop": 8.927696899496729,
-   "ziel_pct": 0.4538009573261288,
-   "stop_pct": -0.2269004786630644,
-   "zeit_utc": "2026-12-11 08:48:00+00:00",
-   "zeit_de": "2026-12-11 09:48:00",
-   "ende_utc": "2026-12-11 09:03:00+00:00"
+   "typ": "EXPLOSION",
+   "ticker": "NDA.DE",
+   "kurs": 118.30000305175781,
+   "score": 91,
+   "relvol": 32.95867768595041,
+   "ziel": 118.89597891058534,
+   "stop": 118.00201512234405,
+   "ziel_pct": 0.5037834686840895,
+   "stop_pct": -0.25189173434204476,
+   "zeit_utc": "2026-12-11 10:30:47+00:00",
+   "zeit_de": "2026-12-11 11:30:47",
+   "ende_utc": "2026-12-11 10:45:47+00:00"
   }
  ],
  "ergebnisse": [
@@ -1384,6 +1389,21 @@
    "netto": -1.194,
    "hoch": 0.039,
    "tief": -0.829,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-11 09:48:00",
+   "ticker": "LHA.DE",
+   "score": 61,
+   "typ": "NORMAL",
+   "relvol": 1.035475162648789,
+   "ziel_pct": 0.454,
+   "stop_pct": -0.227,
+   "ergebnis": "ZIEL",
+   "pct": 0.454,
+   "netto": -0.246,
+   "hoch": 0.514,
+   "tief": 0.022,
    "unvollstaendig": false
   }
  ]
