@@ -1,9 +1,10 @@
 {
  "2026-12-11": {
   "pushed": [
-   "LHA.DE"
+   "LHA.DE",
+   "FNTN.DE"
   ],
-  "count": 1,
+  "count": 2,
   "exp_count": 1,
   "exp_pushed": [
    "NDA.DE"
@@ -11,18 +12,17 @@
  },
  "offen": [
   {
-   "typ": "EXPLOSION",
-   "ticker": "NDA.DE",
-   "kurs": 118.30000305175781,
-   "score": 91,
-   "relvol": 32.95867768595041,
-   "ziel": 118.89597891058534,
-   "stop": 118.00201512234405,
-   "ziel_pct": 0.5037834686840895,
-   "stop_pct": -0.25189173434204476,
-   "zeit_utc": "2026-12-11 10:30:47+00:00",
-   "zeit_de": "2026-12-11 11:30:47",
-   "ende_utc": "2026-12-11 10:45:47+00:00"
+   "ticker": "FNTN.DE",
+   "kurs": 26.540000915527344,
+   "score": 62,
+   "relvol": 0.7930417418018427,
+   "ziel": 26.620577799938822,
+   "stop": 26.499712473321605,
+   "ziel_pct": 0.3036054319212155,
+   "stop_pct": -0.15180271596060774,
+   "zeit_utc": "2026-12-11 12:02:39+00:00",
+   "zeit_de": "2026-12-11 13:02:39",
+   "ende_utc": "2026-12-11 12:17:39+00:00"
   }
  ],
  "ergebnisse": [
@@ -1404,6 +1404,21 @@
    "netto": -0.246,
    "hoch": 0.514,
    "tief": 0.022,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-11 11:30:47",
+   "ticker": "NDA.DE",
+   "score": 91,
+   "typ": "EXPLOSION",
+   "relvol": 32.95867768595041,
+   "ziel_pct": 0.504,
+   "stop_pct": -0.252,
+   "ergebnis": "NICHTS",
+   "pct": 0.254,
+   "netto": -0.446,
+   "hoch": 0.254,
+   "tief": 0.0,
    "unvollstaendig": false
   }
  ]
