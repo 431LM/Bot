@@ -478,7 +478,8 @@
 "R|HAG.DE|2026-12-10 10:50:37",
 "R|VNA.DE|2026-12-10 12:25:10",
 "R|AVAV|2026-12-10 16:05:30",
-"R|LHA.DE|2026-12-11 08:48:00"
+"R|LHA.DE|2026-12-11 08:48:00",
+"R|FNTN.DE|2026-12-11 12:02:39"
 ],
 "abgelehnt": [
 {
@@ -666,6 +667,12 @@
 "ticker": "LHA.DE",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-11T08:48:00+00:00"
+},
+{
+"id": "R|FNTN.DE|2026-12-11 12:02:39",
+"ticker": "FNTN.DE",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-11T12:02:39+00:00"
 }
 ],
 "pausiert": true
