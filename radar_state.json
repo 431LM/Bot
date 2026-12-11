@@ -3,9 +3,10 @@
   "pushed": [
    "LHA.DE",
    "FNTN.DE",
-   "META"
+   "META",
+   "SHOP"
   ],
-  "count": 3,
+  "count": 4,
   "exp_count": 2,
   "exp_pushed": [
    "NDA.DE",
@@ -14,31 +15,17 @@
  },
  "offen": [
   {
-   "typ": "EXPLOSION",
-   "ticker": "PL",
-   "kurs": 11.244999885559082,
-   "score": 87,
-   "relvol": 3.017557753063338,
-   "ziel": 11.48610148787561,
-   "stop": 11.124449084400817,
-   "ziel_pct": 2.144078299424023,
-   "stop_pct": -1.0720391497120114,
-   "zeit_utc": "2026-12-11 15:22:13+00:00",
-   "zeit_de": "2026-12-11 16:22:13",
-   "ende_utc": "2026-12-11 15:37:13+00:00"
-  },
-  {
-   "ticker": "META",
-   "kurs": 674.8699951171875,
-   "score": 95,
-   "relvol": 2.308687469206318,
-   "ziel": 682.6401815865503,
-   "stop": 670.9849018825062,
-   "ziel_pct": 1.1513604880319863,
-   "stop_pct": -0.5756802440159932,
-   "zeit_utc": "2026-12-11 15:22:13+00:00",
-   "zeit_de": "2026-12-11 16:22:13",
-   "ende_utc": "2026-12-11 15:37:13+00:00"
+   "ticker": "SHOP",
+   "kurs": 157.61000061035156,
+   "score": 88,
+   "relvol": 1.9661815120461739,
+   "ziel": 160.29017021603192,
+   "stop": 156.26991580751138,
+   "ziel_pct": 1.7005073252339802,
+   "stop_pct": -0.8502536626169901,
+   "zeit_utc": "2026-12-11 16:58:00+00:00",
+   "zeit_de": "2026-12-11 17:58:00",
+   "ende_utc": "2026-12-11 17:13:00+00:00"
   }
  ],
  "ergebnisse": [
@@ -1450,6 +1437,36 @@
    "netto": -0.549,
    "hoch": 0.301,
    "tief": 0.151,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-11 16:22:13",
+   "ticker": "PL",
+   "score": 87,
+   "typ": "EXPLOSION",
+   "relvol": 3.017557753063338,
+   "ziel_pct": 2.144,
+   "stop_pct": -1.072,
+   "ergebnis": "NICHTS",
+   "pct": -0.267,
+   "netto": -0.967,
+   "hoch": 1.289,
+   "tief": -0.667,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-11 16:22:13",
+   "ticker": "META",
+   "score": 95,
+   "typ": "NORMAL",
+   "relvol": 2.308687469206318,
+   "ziel_pct": 1.151,
+   "stop_pct": -0.576,
+   "ergebnis": "NICHTS",
+   "pct": 0.301,
+   "netto": -0.399,
+   "hoch": 0.528,
+   "tief": -0.253,
    "unvollstaendig": false
   }
  ]
