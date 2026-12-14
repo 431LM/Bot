@@ -3,9 +3,10 @@
   "pushed": [
    "FNTN.DE",
    "CON.DE",
-   "SY1.DE"
+   "SY1.DE",
+   "ESLT"
   ],
-  "count": 3,
+  "count": 4,
   "exp_count": 1,
   "exp_pushed": [
    "DEZ.DE"
@@ -13,31 +14,17 @@
  },
  "offen": [
   {
-   "typ": "EXPLOSION",
-   "ticker": "DEZ.DE",
-   "kurs": 8.645000457763672,
-   "score": 99,
-   "relvol": 17.192594373647513,
-   "ziel": 8.69571837651089,
-   "stop": 8.619641498390063,
-   "ziel_pct": 0.5866734073064351,
-   "stop_pct": -0.29333670365321757,
-   "zeit_utc": "2026-12-14 13:11:28+00:00",
-   "zeit_de": "2026-12-14 14:11:28",
-   "ende_utc": "2026-12-14 13:26:28+00:00"
-  },
-  {
-   "ticker": "SY1.DE",
-   "kurs": 99.62000274658203,
-   "score": 65,
-   "relvol": 0.21054891498192355,
-   "ziel": 100.10822250468001,
-   "stop": 99.37589286753304,
-   "ziel_pct": 0.49008205645199376,
-   "stop_pct": -0.24504102822599688,
-   "zeit_utc": "2026-12-14 13:11:28+00:00",
-   "zeit_de": "2026-12-14 14:11:28",
-   "ende_utc": "2026-12-14 13:26:28+00:00"
+   "ticker": "ESLT",
+   "kurs": 804.0800170898438,
+   "score": 95,
+   "relvol": 2.5174423818491616,
+   "ziel": 808.049591646202,
+   "stop": 802.0952298116646,
+   "ziel_pct": 0.49367904586475003,
+   "stop_pct": -0.24683952293237502,
+   "zeit_utc": "2026-12-14 15:02:35+00:00",
+   "zeit_de": "2026-12-14 16:02:35",
+   "ende_utc": "2026-12-14 15:17:35+00:00"
   }
  ],
  "ergebnisse": [
@@ -1539,6 +1526,36 @@
    "netto": -0.945,
    "hoch": 0.104,
    "tief": -0.261,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-14 14:11:28",
+   "ticker": "DEZ.DE",
+   "score": 99,
+   "typ": "EXPLOSION",
+   "relvol": 17.192594373647513,
+   "ziel_pct": 0.587,
+   "stop_pct": -0.293,
+   "ergebnis": "NICHTS",
+   "pct": 0.289,
+   "netto": -0.411,
+   "hoch": 0.578,
+   "tief": 0.174,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-14 14:11:28",
+   "ticker": "SY1.DE",
+   "score": 65,
+   "typ": "NORMAL",
+   "relvol": 0.21054891498192355,
+   "ziel_pct": 0.49,
+   "stop_pct": -0.245,
+   "ergebnis": "STOPP",
+   "pct": -0.245,
+   "netto": -0.945,
+   "hoch": 0.201,
+   "tief": -0.341,
    "unvollstaendig": false
   }
  ]
