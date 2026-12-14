@@ -12,21 +12,7 @@
    "DEZ.DE"
   ]
  },
- "offen": [
-  {
-   "ticker": "ESLT",
-   "kurs": 804.0800170898438,
-   "score": 95,
-   "relvol": 2.5174423818491616,
-   "ziel": 808.049591646202,
-   "stop": 802.0952298116646,
-   "ziel_pct": 0.49367904586475003,
-   "stop_pct": -0.24683952293237502,
-   "zeit_utc": "2026-12-14 15:02:35+00:00",
-   "zeit_de": "2026-12-14 16:02:35",
-   "ende_utc": "2026-12-14 15:17:35+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1556,6 +1542,21 @@
    "netto": -0.945,
    "hoch": 0.201,
    "tief": -0.341,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-14 16:02:35",
+   "ticker": "ESLT",
+   "score": 95,
+   "typ": "NORMAL",
+   "relvol": 2.5174423818491616,
+   "ziel_pct": 0.494,
+   "stop_pct": -0.247,
+   "ergebnis": "NICHTS",
+   "pct": 0.16,
+   "netto": -0.54,
+   "hoch": 0.16,
+   "tief": -0.187,
    "unvollstaendig": false
   }
  ]
