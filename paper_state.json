@@ -484,7 +484,8 @@
 "R|SHOP|2026-12-11 16:58:00",
 "R|FNTN.DE|2026-12-14 09:26:08",
 "R|CON.DE|2026-12-14 11:27:45",
-"R|SY1.DE|2026-12-14 13:11:28"
+"R|SY1.DE|2026-12-14 13:11:28",
+"R|ESLT|2026-12-14 15:02:35"
 ],
 "abgelehnt": [
 {
@@ -708,6 +709,12 @@
 "ticker": "SY1.DE",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-14T13:11:28+00:00"
+},
+{
+"id": "R|ESLT|2026-12-14 15:02:35",
+"ticker": "ESLT",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-14T15:02:35+00:00"
 }
 ],
 "pausiert": true
