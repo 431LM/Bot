@@ -7,38 +7,26 @@
    "NET"
   ],
   "count": 4,
-  "exp_count": 1,
+  "exp_count": 2,
   "exp_pushed": [
-   "ORCL"
+   "ORCL",
+   "OPEN"
   ]
  },
  "offen": [
   {
    "typ": "EXPLOSION",
-   "ticker": "ORCL",
-   "kurs": 109.26000213623047,
-   "score": 78,
-   "relvol": 4.368853490899557,
-   "ziel": 110.87333886948673,
-   "stop": 108.45333376960234,
-   "ziel_pct": 1.476603241545512,
-   "stop_pct": -0.738301620772756,
-   "zeit_utc": "2026-12-15 16:58:36+00:00",
-   "zeit_de": "2026-12-15 17:58:36",
-   "ende_utc": "2026-12-15 17:13:36+00:00"
-  },
-  {
-   "ticker": "NET",
-   "kurs": 342.5,
-   "score": 75,
-   "relvol": 2.7835597422872125,
-   "ziel": 348.72449681716455,
-   "stop": 339.3877515914177,
-   "ziel_pct": 1.817371333478708,
-   "stop_pct": -0.908685666739354,
-   "zeit_utc": "2026-12-15 16:58:36+00:00",
-   "zeit_de": "2026-12-15 17:58:36",
-   "ende_utc": "2026-12-15 17:13:36+00:00"
+   "ticker": "OPEN",
+   "kurs": 0.9279999732971191,
+   "score": 72,
+   "relvol": 3.758189556721558,
+   "ziel": 0.9602013217702386,
+   "stop": 0.9118992990605594,
+   "ziel_pct": 3.469972995657572,
+   "stop_pct": -1.734986497828786,
+   "zeit_utc": "2026-12-15 18:13:19+00:00",
+   "zeit_de": "2026-12-15 19:13:19",
+   "ende_utc": "2026-12-15 18:28:19+00:00"
   }
  ],
  "ergebnisse": [
@@ -1630,6 +1618,36 @@
    "netto": -1.464,
    "hoch": 0.124,
    "tief": -1.448,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-15 17:58:36",
+   "ticker": "ORCL",
+   "score": 78,
+   "typ": "EXPLOSION",
+   "relvol": 4.368853490899557,
+   "ziel_pct": 1.477,
+   "stop_pct": -0.738,
+   "ergebnis": "STOPP",
+   "pct": -0.738,
+   "netto": -1.438,
+   "hoch": 0.311,
+   "tief": -0.805,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-15 17:58:36",
+   "ticker": "NET",
+   "score": 75,
+   "typ": "NORMAL",
+   "relvol": 2.7835597422872125,
+   "ziel_pct": 1.817,
+   "stop_pct": -0.909,
+   "ergebnis": "NICHTS",
+   "pct": 0.128,
+   "netto": -0.572,
+   "hoch": 0.263,
+   "tief": -0.514,
    "unvollstaendig": false
   }
  ]
