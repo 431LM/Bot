@@ -486,7 +486,8 @@
 "R|CON.DE|2026-12-14 11:27:45",
 "R|SY1.DE|2026-12-14 13:11:28",
 "R|ESLT|2026-12-14 15:02:35",
-"R|SY1.DE|2026-12-15 08:54:01"
+"R|SY1.DE|2026-12-15 08:54:01",
+"R|DTE.DE|2026-12-15 10:29:48"
 ],
 "abgelehnt": [
 {
@@ -722,6 +723,12 @@
 "ticker": "SY1.DE",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-15T08:54:01+00:00"
+},
+{
+"id": "R|DTE.DE|2026-12-15 10:29:48",
+"ticker": "DTE.DE",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-15T10:29:48+00:00"
 }
 ],
 "pausiert": true
