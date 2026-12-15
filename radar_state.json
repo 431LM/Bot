@@ -13,22 +13,7 @@
    "OPEN"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "OPEN",
-   "kurs": 0.9279999732971191,
-   "score": 72,
-   "relvol": 3.758189556721558,
-   "ziel": 0.9602013217702386,
-   "stop": 0.9118992990605594,
-   "ziel_pct": 3.469972995657572,
-   "stop_pct": -1.734986497828786,
-   "zeit_utc": "2026-12-15 18:13:19+00:00",
-   "zeit_de": "2026-12-15 19:13:19",
-   "ende_utc": "2026-12-15 18:28:19+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1648,6 +1633,21 @@
    "netto": -0.572,
    "hoch": 0.263,
    "tief": -0.514,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-15 19:13:19",
+   "ticker": "OPEN",
+   "score": 72,
+   "typ": "EXPLOSION",
+   "relvol": 3.758189556721558,
+   "ziel_pct": 3.47,
+   "stop_pct": -1.735,
+   "ergebnis": "NICHTS",
+   "pct": -0.647,
+   "netto": -1.347,
+   "hoch": 0.216,
+   "tief": -1.304,
    "unvollstaendig": false
   }
  ]
