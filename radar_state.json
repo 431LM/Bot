@@ -13,35 +13,7 @@
    "LIN"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "LIN",
-   "kurs": 487.2550048828125,
-   "score": 84,
-   "relvol": 4.483041119394869,
-   "ziel": 489.60125958515454,
-   "stop": 486.08187753164145,
-   "ziel_pct": 0.48152500822568906,
-   "stop_pct": -0.24076250411284453,
-   "zeit_utc": "2026-12-16 15:23:16+00:00",
-   "zeit_de": "2026-12-16 16:23:16",
-   "ende_utc": "2026-12-16 15:38:16+00:00"
-  },
-  {
-   "ticker": "FFIV",
-   "kurs": 432.0950012207031,
-   "score": 88,
-   "relvol": 1.5405235695815556,
-   "ziel": 437.5769049341191,
-   "stop": 429.35404936399516,
-   "ziel_pct": 1.2686801971624557,
-   "stop_pct": -0.6343400985812279,
-   "zeit_utc": "2026-12-16 15:23:16+00:00",
-   "zeit_de": "2026-12-16 16:23:16",
-   "ende_utc": "2026-12-16 15:38:16+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1721,6 +1693,36 @@
    "netto": -0.947,
    "hoch": 0.195,
    "tief": -1.27,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-16 16:23:16",
+   "ticker": "LIN",
+   "score": 84,
+   "typ": "EXPLOSION",
+   "relvol": 4.483041119394869,
+   "ziel_pct": 0.482,
+   "stop_pct": -0.241,
+   "ergebnis": "NICHTS",
+   "pct": 0.248,
+   "netto": -0.452,
+   "hoch": 0.355,
+   "tief": -0.013,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-16 16:23:16",
+   "ticker": "FFIV",
+   "score": 88,
+   "typ": "NORMAL",
+   "relvol": 1.5405235695815556,
+   "ziel_pct": 1.269,
+   "stop_pct": -0.634,
+   "ergebnis": "NICHTS",
+   "pct": 1.133,
+   "netto": 0.433,
+   "hoch": 1.133,
+   "tief": -0.325,
    "unvollstaendig": false
   }
  ]
