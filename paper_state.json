@@ -490,7 +490,8 @@
 "R|DTE.DE|2026-12-15 10:29:48",
 "R|SHOP|2026-12-15 15:25:22",
 "R|NET|2026-12-15 16:58:36",
-"R|DRW3.DE|2026-12-16 10:29:14"
+"R|DRW3.DE|2026-12-16 10:29:14",
+"R|CON.DE|2026-12-16 12:58:37"
 ],
 "abgelehnt": [
 {
@@ -750,6 +751,12 @@
 "ticker": "DRW3.DE",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-16T10:29:14+00:00"
+},
+{
+"id": "R|CON.DE|2026-12-16 12:58:37",
+"ticker": "CON.DE",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-16T12:58:37+00:00"
 }
 ],
 "pausiert": true
