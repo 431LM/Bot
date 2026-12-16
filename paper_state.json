@@ -489,7 +489,8 @@
 "R|SY1.DE|2026-12-15 08:54:01",
 "R|DTE.DE|2026-12-15 10:29:48",
 "R|SHOP|2026-12-15 15:25:22",
-"R|NET|2026-12-15 16:58:36"
+"R|NET|2026-12-15 16:58:36",
+"R|DRW3.DE|2026-12-16 10:29:14"
 ],
 "abgelehnt": [
 {
@@ -743,6 +744,12 @@
 "ticker": "NET",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-15T16:58:36+00:00"
+},
+{
+"id": "R|DRW3.DE|2026-12-16 10:29:14",
+"ticker": "DRW3.DE",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-16T10:29:14+00:00"
 }
 ],
 "pausiert": true
