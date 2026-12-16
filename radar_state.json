@@ -14,22 +14,7 @@
    "CGNX"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "CGNX",
-   "kurs": 45.95180130004883,
-   "score": 92,
-   "relvol": 7.70491262281557,
-   "ziel": 46.423615437038464,
-   "stop": 45.71589423155401,
-   "ziel_pct": 1.0267587420759892,
-   "stop_pct": -0.5133793710379946,
-   "zeit_utc": "2026-12-16 16:47:43+00:00",
-   "zeit_de": "2026-12-16 17:47:43",
-   "ende_utc": "2026-12-16 17:02:43+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1739,6 +1724,21 @@
    "netto": 0.433,
    "hoch": 1.133,
    "tief": -0.325,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-16 17:47:43",
+   "ticker": "CGNX",
+   "score": 92,
+   "typ": "EXPLOSION",
+   "relvol": 7.70491262281557,
+   "ziel_pct": 1.027,
+   "stop_pct": -0.513,
+   "ergebnis": "NICHTS",
+   "pct": 0.279,
+   "netto": -0.421,
+   "hoch": 0.344,
+   "tief": -0.156,
    "unvollstaendig": false
   }
  ]
