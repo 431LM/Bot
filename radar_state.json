@@ -6,21 +6,7 @@
   ],
   "count": 2
  },
- "offen": [
-  {
-   "ticker": "CON.DE",
-   "kurs": 76.66000366210938,
-   "score": 65,
-   "relvol": 0.17316047585967598,
-   "ziel": 77.02293958761746,
-   "stop": 76.47853569935533,
-   "ziel_pct": 0.47343583116402943,
-   "stop_pct": -0.23671791558201472,
-   "zeit_utc": "2026-12-16 12:58:37+00:00",
-   "zeit_de": "2026-12-16 13:58:37",
-   "ende_utc": "2026-12-16 13:13:37+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1655,6 +1641,21 @@
    "netto": -1.347,
    "hoch": 0.216,
    "tief": -1.304,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-16 13:58:37",
+   "ticker": "CON.DE",
+   "score": 65,
+   "typ": "NORMAL",
+   "relvol": 0.17316047585967598,
+   "ziel_pct": 0.473,
+   "stop_pct": -0.237,
+   "ergebnis": "STOPP",
+   "pct": -0.237,
+   "netto": -0.937,
+   "hoch": 0.104,
+   "tief": -0.313,
    "unvollstaendig": false
   }
  ]
