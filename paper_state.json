@@ -492,7 +492,8 @@
 "R|NET|2026-12-15 16:58:36",
 "R|DRW3.DE|2026-12-16 10:29:14",
 "R|CON.DE|2026-12-16 12:58:37",
-"R|ESLT|2026-12-16 14:38:44"
+"R|ESLT|2026-12-16 14:38:44",
+"R|FFIV|2026-12-16 15:23:16"
 ],
 "abgelehnt": [
 {
@@ -764,6 +765,12 @@
 "ticker": "ESLT",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-16T14:38:44+00:00"
+},
+{
+"id": "R|FFIV|2026-12-16 15:23:16",
+"ticker": "FFIV",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-16T15:23:16+00:00"
 }
 ],
 "pausiert": true
