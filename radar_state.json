@@ -12,21 +12,7 @@
    "MRNA"
   ]
  },
- "offen": [
-  {
-   "ticker": "META",
-   "kurs": 699.2899780273438,
-   "score": 88,
-   "relvol": 1.7634218378493935,
-   "ziel": 706.9916056185983,
-   "stop": 695.4391642317165,
-   "ziel_pct": 1.1013496308041553,
-   "stop_pct": -0.5506748154020776,
-   "zeit_utc": "2026-12-17 16:00:29+00:00",
-   "zeit_de": "2026-12-17 17:00:29",
-   "ende_utc": "2026-12-17 16:15:29+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1811,6 +1797,21 @@
    "netto": -0.546,
    "hoch": 1.48,
    "tief": -0.587,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-17 17:00:29",
+   "ticker": "META",
+   "score": 88,
+   "typ": "NORMAL",
+   "relvol": 1.7634218378493935,
+   "ziel_pct": 1.101,
+   "stop_pct": -0.551,
+   "ergebnis": "NICHTS",
+   "pct": 0.536,
+   "netto": -0.164,
+   "hoch": 0.582,
+   "tief": -0.047,
    "unvollstaendig": false
   }
  ]
