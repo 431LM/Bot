@@ -3,9 +3,10 @@
   "pushed": [
    "S92.DE",
    "ANET",
-   "MRNA"
+   "MRNA",
+   "META"
   ],
-  "count": 3,
+  "count": 4,
   "exp_count": 1,
   "exp_pushed": [
    "MRNA"
@@ -13,17 +14,17 @@
  },
  "offen": [
   {
-   "ticker": "MRNA",
-   "kurs": 272.3699035644531,
-   "score": 100,
-   "relvol": 11.6628499381521,
-   "ziel": 277.2791372891384,
-   "stop": 269.91528670211045,
-   "ziel_pct": 1.8024141656031305,
-   "stop_pct": -0.9012070828015653,
-   "zeit_utc": "2026-12-17 15:22:26+00:00",
-   "zeit_de": "2026-12-17 16:22:26",
-   "ende_utc": "2026-12-17 15:37:26+00:00"
+   "ticker": "META",
+   "kurs": 699.2899780273438,
+   "score": 88,
+   "relvol": 1.7634218378493935,
+   "ziel": 706.9916056185983,
+   "stop": 695.4391642317165,
+   "ziel_pct": 1.1013496308041553,
+   "stop_pct": -0.5506748154020776,
+   "zeit_utc": "2026-12-17 16:00:29+00:00",
+   "zeit_de": "2026-12-17 17:00:29",
+   "ende_utc": "2026-12-17 16:15:29+00:00"
   }
  ],
  "ergebnisse": [
@@ -1795,6 +1796,21 @@
    "netto": 0.749,
    "hoch": 1.506,
    "tief": -0.256,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-17 16:22:26",
+   "ticker": "MRNA",
+   "score": 100,
+   "typ": "NORMAL",
+   "relvol": 11.6628499381521,
+   "ziel_pct": 1.802,
+   "stop_pct": -0.901,
+   "ergebnis": "NICHTS",
+   "pct": 0.154,
+   "netto": -0.546,
+   "hoch": 1.48,
+   "tief": -0.587,
    "unvollstaendig": false
   }
  ]
