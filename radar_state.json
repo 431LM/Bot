@@ -5,21 +5,7 @@
   ],
   "count": 1
  },
- "offen": [
-  {
-   "ticker": "S92.DE",
-   "kurs": 53.650001525878906,
-   "score": 80,
-   "relvol": 1.226775048574827,
-   "ziel": 54.120278007823906,
-   "stop": 53.4148632849064,
-   "ziel_pct": 0.8765637811178024,
-   "stop_pct": -0.4382818905589012,
-   "zeit_utc": "2026-12-17 08:38:32+00:00",
-   "zeit_de": "2026-12-17 09:38:32",
-   "ende_utc": "2026-12-17 08:53:32+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1744,6 +1730,21 @@
    "netto": -0.421,
    "hoch": 0.344,
    "tief": -0.156,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-17 09:38:32",
+   "ticker": "S92.DE",
+   "score": 80,
+   "typ": "NORMAL",
+   "relvol": 1.226775048574827,
+   "ziel_pct": 0.877,
+   "stop_pct": -0.438,
+   "ergebnis": "STOPP",
+   "pct": -0.438,
+   "netto": -1.138,
+   "hoch": -0.466,
+   "tief": -1.212,
    "unvollstaendig": false
   }
  ]
