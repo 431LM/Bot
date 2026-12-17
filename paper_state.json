@@ -494,7 +494,8 @@
 "R|CON.DE|2026-12-16 12:58:37",
 "R|ESLT|2026-12-16 14:38:44",
 "R|FFIV|2026-12-16 15:23:16",
-"R|S92.DE|2026-12-17 08:38:32"
+"R|S92.DE|2026-12-17 08:38:32",
+"R|ANET|2026-12-17 14:37:17"
 ],
 "abgelehnt": [
 {
@@ -778,6 +779,12 @@
 "ticker": "S92.DE",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-17T08:38:32+00:00"
+},
+{
+"id": "R|ANET|2026-12-17 14:37:17",
+"ticker": "ANET",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-17T14:37:17+00:00"
 }
 ],
 "pausiert": true
