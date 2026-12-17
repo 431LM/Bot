@@ -13,22 +13,7 @@
    "CAR"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "CAR",
-   "kurs": 132.1999969482422,
-   "score": 81,
-   "relvol": 3.199271555648946,
-   "ziel": 133.93535965663972,
-   "stop": 131.33231559404342,
-   "ziel_pct": 1.3126798399828767,
-   "stop_pct": -0.6563399199914384,
-   "zeit_utc": "2026-12-17 17:57:38+00:00",
-   "zeit_de": "2026-12-17 18:57:38",
-   "ende_utc": "2026-12-17 18:12:38+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1828,6 +1813,21 @@
    "netto": -0.164,
    "hoch": 0.582,
    "tief": -0.047,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-17 18:57:38",
+   "ticker": "CAR",
+   "score": 81,
+   "typ": "EXPLOSION",
+   "relvol": 3.199271555648946,
+   "ziel_pct": 1.313,
+   "stop_pct": -0.656,
+   "ergebnis": "NICHTS",
+   "pct": 0.567,
+   "netto": -0.133,
+   "hoch": 0.651,
+   "tief": 0.197,
    "unvollstaendig": false
   }
  ]
