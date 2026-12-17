@@ -495,7 +495,8 @@
 "R|ESLT|2026-12-16 14:38:44",
 "R|FFIV|2026-12-16 15:23:16",
 "R|S92.DE|2026-12-17 08:38:32",
-"R|ANET|2026-12-17 14:37:17"
+"R|ANET|2026-12-17 14:37:17",
+"R|MRNA|2026-12-17 15:22:26"
 ],
 "abgelehnt": [
 {
@@ -785,6 +786,12 @@
 "ticker": "ANET",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-17T14:37:17+00:00"
+},
+{
+"id": "R|MRNA|2026-12-17 15:22:26",
+"ticker": "MRNA",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-17T15:22:26+00:00"
 }
 ],
 "pausiert": true
