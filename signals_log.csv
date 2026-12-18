@@ -6,3 +6,4 @@ time,ticker,type,bar,price,vol_x,rsi,detail
 2026-12-09 17:21,SNG.DE,LONG,2026-12-09,44.5,2.4,84.0,Ausbruch + Volumen + über SMA50
 2026-12-10 13:29,SNG.DE,LONG,2026-12-10,47.1,2.0,85.0,Ausbruch + Volumen + über SMA50
 2026-12-18 20:19,IFX.DE,LONG,2026-12-18,50.0,2.2,59.0,Ausbruch + Volumen + über SMA50
+2026-12-18 22:43,PLTR,LONG,2026-12-18,204.26,2.0,68.0,Ausbruch + Volumen + über SMA50
