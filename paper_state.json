@@ -498,7 +498,8 @@
 "R|ANET|2026-12-17 14:37:17",
 "R|MRNA|2026-12-17 15:22:26",
 "R|META|2026-12-17 16:00:29",
-"R|ANET|2026-12-18 14:30:32"
+"R|ANET|2026-12-18 14:30:32",
+"R|CCL|2026-12-18 19:15:27"
 ],
 "abgelehnt": [
 {
@@ -806,6 +807,12 @@
 "ticker": "ANET",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-18T14:30:32+00:00"
+},
+{
+"id": "R|CCL|2026-12-18 19:15:27",
+"ticker": "CCL",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-18T19:15:27+00:00"
 }
 ],
 "pausiert": true
