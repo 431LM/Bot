@@ -6,21 +6,7 @@
   ],
   "count": 2
  },
- "offen": [
-  {
-   "ticker": "CCL",
-   "kurs": 31.405000686645508,
-   "score": 100,
-   "relvol": 2.726139663785822,
-   "ziel": 31.69030730710128,
-   "stop": 31.262347376417623,
-   "ziel_pct": 0.9084751288577186,
-   "stop_pct": -0.4542375644288593,
-   "zeit_utc": "2026-12-18 19:15:27+00:00",
-   "zeit_de": "2026-12-18 20:15:27",
-   "ende_utc": "2026-12-18 19:30:27+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1850,6 +1836,21 @@
    "netto": -1.229,
    "hoch": 2.797,
    "tief": -1.029,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-18 20:15:27",
+   "ticker": "CCL",
+   "score": 100,
+   "typ": "NORMAL",
+   "relvol": 2.726139663785822,
+   "ziel_pct": 0.908,
+   "stop_pct": -0.454,
+   "ergebnis": "NICHTS",
+   "pct": -0.223,
+   "netto": -0.923,
+   "hoch": 0.131,
+   "tief": -0.303,
    "unvollstaendig": false
   }
  ]
