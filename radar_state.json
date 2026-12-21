@@ -1,25 +1,9 @@
 {
- "2026-12-21": {
-  "pushed": [
-   "ASTS"
-  ],
-  "count": 1
+ "2026-12-22": {
+  "pushed": [],
+  "count": 0
  },
- "offen": [
-  {
-   "ticker": "ASTS",
-   "kurs": 33.88759994506836,
-   "score": 95,
-   "relvol": 6.55113159468016,
-   "ziel": 34.63507277137051,
-   "stop": 33.51386353191729,
-   "ziel_pct": 2.205741414304351,
-   "stop_pct": -1.1028707071521755,
-   "zeit_utc": "2026-12-21 16:27:53+00:00",
-   "zeit_de": "2026-12-21 17:27:53",
-   "ende_utc": "2026-12-21 16:42:53+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1864,6 +1848,21 @@
    "netto": -0.923,
    "hoch": 0.131,
    "tief": -0.303,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-21 17:27:53",
+   "ticker": "ASTS",
+   "score": 95,
+   "typ": "NORMAL",
+   "relvol": 6.55113159468016,
+   "ziel_pct": 2.206,
+   "stop_pct": -1.103,
+   "ergebnis": "STOPP",
+   "pct": -1.103,
+   "netto": -1.803,
+   "hoch": 0.036,
+   "tief": -3.327,
    "unvollstaendig": false
   }
  ]
