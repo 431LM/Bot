@@ -500,7 +500,8 @@
 "R|META|2026-12-17 16:00:29",
 "R|ANET|2026-12-18 14:30:32",
 "R|CCL|2026-12-18 19:15:27",
-"R|ASTS|2026-12-21 16:27:53"
+"R|ASTS|2026-12-21 16:27:53",
+"R|AMZN|2026-12-22 14:43:19"
 ],
 "abgelehnt": [
 {
@@ -820,6 +821,12 @@
 "ticker": "ASTS",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-21T16:27:53+00:00"
+},
+{
+"id": "R|AMZN|2026-12-22 14:43:19",
+"ticker": "AMZN",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-22T14:43:19+00:00"
 }
 ],
 "pausiert": true
