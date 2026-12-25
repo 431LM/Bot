@@ -506,7 +506,8 @@
 "R|MP|2026-12-23 14:31:44",
 "R|UUUU|2026-12-23 20:11:23",
 "R|FNTN.DE|2026-12-24 14:31:17",
-"R|AMZN|2026-12-24 20:14:36"
+"R|AMZN|2026-12-24 20:14:36",
+"R|FNTN.DE|2026-12-25 14:25:38"
 ],
 "abgelehnt": [
 {
@@ -862,6 +863,12 @@
 "ticker": "AMZN",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-24T20:14:36+00:00"
+},
+{
+"id": "R|FNTN.DE|2026-12-25 14:25:38",
+"ticker": "FNTN.DE",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-25T14:25:38+00:00"
 }
 ],
 "pausiert": true
