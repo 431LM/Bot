@@ -5,21 +5,7 @@
   ],
   "count": 1
  },
- "offen": [
-  {
-   "ticker": "ESLT",
-   "kurs": 843.0,
-   "score": 82,
-   "relvol": 2.7453497892330434,
-   "ziel": 846.5272681600035,
-   "stop": 841.2363659199983,
-   "ziel_pct": 0.41841852431832227,
-   "stop_pct": -0.20920926215916114,
-   "zeit_utc": "2026-12-29 15:31:44+00:00",
-   "zeit_de": "2026-12-29 16:31:44",
-   "ende_utc": "2026-12-29 15:46:44+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1984,6 +1970,21 @@
    "netto": -0.35,
    "hoch": 1.259,
    "tief": -0.35,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-29 16:31:44",
+   "ticker": "ESLT",
+   "score": 82,
+   "typ": "NORMAL",
+   "relvol": 2.7453497892330434,
+   "ziel_pct": 0.418,
+   "stop_pct": -0.209,
+   "ergebnis": "STOPP",
+   "pct": -0.209,
+   "netto": -0.909,
+   "hoch": 0.083,
+   "tief": -0.356,
    "unvollstaendig": false
   }
  ]
