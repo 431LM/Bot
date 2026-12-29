@@ -1,25 +1,9 @@
 {
- "2026-12-28": {
-  "pushed": [
-   "UUUU"
-  ],
-  "count": 1
+ "2026-12-29": {
+  "pushed": [],
+  "count": 0
  },
- "offen": [
-  {
-   "ticker": "UUUU",
-   "kurs": 7.150000095367432,
-   "score": 95,
-   "relvol": 2.4720972211653978,
-   "ziel": 7.355867688943775,
-   "stop": 7.04706629857926,
-   "ziel_pct": 2.8792670046218243,
-   "stop_pct": -1.4396335023109121,
-   "zeit_utc": "2026-12-28 17:23:56+00:00",
-   "zeit_de": "2026-12-28 18:23:56",
-   "ende_utc": "2026-12-28 17:38:56+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -1969,6 +1953,21 @@
    "netto": -1.051,
    "hoch": 0.43,
    "tief": -0.358,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-28 18:23:56",
+   "ticker": "UUUU",
+   "score": 95,
+   "typ": "NORMAL",
+   "relvol": 2.4720972211653978,
+   "ziel_pct": 2.879,
+   "stop_pct": -1.44,
+   "ergebnis": "NICHTS",
+   "pct": 0.35,
+   "netto": -0.35,
+   "hoch": 1.259,
+   "tief": -0.35,
    "unvollstaendig": false
   }
  ]
