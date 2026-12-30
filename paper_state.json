@@ -511,7 +511,8 @@
 "R|AMZN|2026-12-25 19:58:43",
 "R|UUUU|2026-12-28 17:23:56",
 "R|ESLT|2026-12-29 15:31:44",
-"R|CRWD|2026-12-30 14:48:22"
+"R|CRWD|2026-12-30 14:48:22",
+"R|NET|2026-12-30 20:58:47"
 ],
 "abgelehnt": [
 {
@@ -897,6 +898,12 @@
 "ticker": "CRWD",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-30T14:48:22+00:00"
+},
+{
+"id": "R|NET|2026-12-30 20:58:47",
+"ticker": "NET",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-30T20:58:47+00:00"
 }
 ],
 "pausiert": true
