@@ -510,7 +510,8 @@
 "R|FNTN.DE|2026-12-25 14:25:38",
 "R|AMZN|2026-12-25 19:58:43",
 "R|UUUU|2026-12-28 17:23:56",
-"R|ESLT|2026-12-29 15:31:44"
+"R|ESLT|2026-12-29 15:31:44",
+"R|CRWD|2026-12-30 14:48:22"
 ],
 "abgelehnt": [
 {
@@ -890,6 +891,12 @@
 "ticker": "ESLT",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-29T15:31:44+00:00"
+},
+{
+"id": "R|CRWD|2026-12-30 14:48:22",
+"ticker": "CRWD",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2026-12-30T14:48:22+00:00"
 }
 ],
 "pausiert": true
