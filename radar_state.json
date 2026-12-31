@@ -1,45 +1,9 @@
 {
- "2026-12-30": {
-  "pushed": [
-   "CRWD",
-   "NET"
-  ],
-  "count": 2,
-  "exp_count": 2,
-  "exp_pushed": [
-   "PLTR",
-   "GEN"
-  ]
+ "2026-12-31": {
+  "pushed": [],
+  "count": 0
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "GEN",
-   "kurs": 34.880001068115234,
-   "score": 73,
-   "relvol": 3.644818676970346,
-   "ziel": 35.095557903060666,
-   "stop": 34.77222265064252,
-   "ziel_pct": 0.617995494107012,
-   "stop_pct": -0.308997747053506,
-   "zeit_utc": "2026-12-30 20:58:47+00:00",
-   "zeit_de": "2026-12-30 21:58:47",
-   "ende_utc": "2026-12-30 21:13:47+00:00"
-  },
-  {
-   "ticker": "NET",
-   "kurs": 416.8500061035156,
-   "score": 75,
-   "relvol": 0.6742757522558659,
-   "ziel": 420.4896743293389,
-   "stop": 415.030171990604,
-   "ziel_pct": 0.87313618148765,
-   "stop_pct": -0.436568090743825,
-   "zeit_utc": "2026-12-30 20:58:47+00:00",
-   "zeit_de": "2026-12-30 21:58:47",
-   "ende_utc": "2026-12-30 21:13:47+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -2050,6 +2014,36 @@
    "hoch": 0.359,
    "tief": -0.855,
    "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-30 21:58:47",
+   "ticker": "GEN",
+   "score": 73,
+   "typ": "EXPLOSION",
+   "relvol": 3.644818676970346,
+   "ziel_pct": 0.618,
+   "stop_pct": -0.309,
+   "ergebnis": "NICHTS",
+   "pct": -0.029,
+   "netto": -0.729,
+   "hoch": 0.057,
+   "tief": -0.186,
+   "unvollstaendig": true
+  },
+  {
+   "zeit_de": "2026-12-30 21:58:47",
+   "ticker": "NET",
+   "score": 75,
+   "typ": "NORMAL",
+   "relvol": 0.6742757522558659,
+   "ziel_pct": 0.873,
+   "stop_pct": -0.437,
+   "ergebnis": "NICHTS",
+   "pct": 0.041,
+   "netto": -0.659,
+   "hoch": 0.146,
+   "tief": -0.036,
+   "unvollstaendig": true
   }
  ]
 }
