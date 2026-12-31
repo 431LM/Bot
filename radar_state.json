@@ -9,35 +9,7 @@
    "DDOG"
   ]
  },
- "offen": [
-  {
-   "typ": "EXPLOSION",
-   "ticker": "DDOG",
-   "kurs": 210.61500549316406,
-   "score": 99,
-   "relvol": 6.496284948295672,
-   "ziel": 212.4812706236804,
-   "stop": 209.68187292790589,
-   "ziel_pct": 0.8861026431361669,
-   "stop_pct": -0.44305132156808347,
-   "zeit_utc": "2026-12-31 14:59:13+00:00",
-   "zeit_de": "2026-12-31 15:59:13",
-   "ende_utc": "2026-12-31 15:14:13+00:00"
-  },
-  {
-   "ticker": "FCX",
-   "kurs": 56.564998626708984,
-   "score": 95,
-   "relvol": 7.023089043024408,
-   "ziel": 56.83401473825717,
-   "stop": 56.43049057093489,
-   "ziel_pct": 0.4755875861033946,
-   "stop_pct": -0.2377937930516973,
-   "zeit_utc": "2026-12-31 14:59:13+00:00",
-   "zeit_de": "2026-12-31 15:59:13",
-   "ende_utc": "2026-12-31 15:14:13+00:00"
-  }
- ],
+ "offen": [],
  "ergebnisse": [
   {
    "zeit_de": "2026-11-19 09:13:30",
@@ -2078,6 +2050,36 @@
    "hoch": 0.146,
    "tief": -0.036,
    "unvollstaendig": true
+  },
+  {
+   "zeit_de": "2026-12-31 15:59:13",
+   "ticker": "DDOG",
+   "score": 99,
+   "typ": "EXPLOSION",
+   "relvol": 6.496284948295672,
+   "ziel_pct": 0.886,
+   "stop_pct": -0.443,
+   "ergebnis": "STOPP",
+   "pct": -0.443,
+   "netto": -1.143,
+   "hoch": 0.192,
+   "tief": -2.182,
+   "unvollstaendig": false
+  },
+  {
+   "zeit_de": "2026-12-31 15:59:13",
+   "ticker": "FCX",
+   "score": 95,
+   "typ": "NORMAL",
+   "relvol": 7.023089043024408,
+   "ziel_pct": 0.476,
+   "stop_pct": -0.238,
+   "ergebnis": "STOPP",
+   "pct": -0.238,
+   "netto": -0.938,
+   "hoch": 1.176,
+   "tief": -0.345,
+   "unvollstaendig": false
   }
  ]
 }
