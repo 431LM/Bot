@@ -513,7 +513,8 @@
 "R|ESLT|2026-12-29 15:31:44",
 "R|CRWD|2026-12-30 14:48:22",
 "R|NET|2026-12-30 20:58:47",
-"R|FCX|2026-12-31 14:59:13"
+"R|FCX|2026-12-31 14:59:13",
+"R|FCX|2027-01-01 15:29:10"
 ],
 "abgelehnt": [
 {
@@ -911,6 +912,12 @@
 "ticker": "FCX",
 "grund": "Pause wegen Drawdown-Grenze",
 "zeit": "2026-12-31T14:59:13+00:00"
+},
+{
+"id": "R|FCX|2027-01-01 15:29:10",
+"ticker": "FCX",
+"grund": "Pause wegen Drawdown-Grenze",
+"zeit": "2027-01-01T15:29:10+00:00"
 }
 ],
 "pausiert": true
